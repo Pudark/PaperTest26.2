@@ -1,0 +1,6 @@
+name: KnockTest
+version: '${version}'
+
+main: io.github.Pudark.knockTest.KnockTest
+api-version: '26.2'
+load: POSTWORLD
